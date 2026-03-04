@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PeerConnect Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>PeerConnect</h1>
+<h2>Login</h2>
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p>Select Dashboard</p>
+
+<button onclick="goTeacher()">Teacher</button>
+<button onclick="goStudent()">Student</button>
+
+</div>
+
+<script>
+
+function goTeacher(){
+window.location.href="teacher.html"
+}
+
+function goStudent(){
+window.location.href="student.html"
+}
+
+function login(){
+alert("Frontend Demo Login Successful")
+}
+
+</script>
+
+</body>
+</html>
